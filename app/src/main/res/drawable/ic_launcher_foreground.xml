@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal Skydive-inspired parachute/orb arc + pearl cursor dot -->
+    <path
+        android:fillColor="#4DA3FF"
+        android:pathData="M28,53C28,38.64 39.64,27 54,27C68.36,27 80,38.64 80,53C74,49.2 66.5,48.5 54,54C41.5,48.5 34,49.2 28,53Z" />
+    <path
+        android:fillColor="#EBF5FF"
+        android:pathData="M54,61m-7,0a7,7 0 1,1 14,0a7,7 0 1,1 -14,0" />
+    <path
+        android:strokeColor="#A7D2FF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M34,51 L54,61 M74,51 L54,61 M54,53 L54,61" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,74 L58,74 L54,82 Z" />
+</vector>

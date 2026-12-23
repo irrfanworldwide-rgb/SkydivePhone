@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SkyDive Phone</string>
+    <string name="tile_label">SkyDive</string>
+    <string name="accessibility_service_label">SkyDive Screen Control</string>
+    <string name="accessibility_service_description">Lets SkyDive see the active screen, draw visual guides over apps, and tap, scroll, or type when you ask. Password fields are always skipped, and you can stop immediately anytime.</string>
+    <string name="notification_channel_name">SkyDive Active Session</string>
+    <string name="notification_channel_desc">Shown while the SkyDive floating bar or live voice session is active.</string>
+</resources>
